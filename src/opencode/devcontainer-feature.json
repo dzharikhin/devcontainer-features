@@ -1,0 +1,16 @@
+{
+    "name": "OpenCode",
+    "id": "opencode",
+    "version": "1.0.0",
+    "description": "OpenCode AI coding agent for the terminal (the v2 line). Installs the release binary with SHA-256 verification; 'latest' resolves to the newest v2 via the official update endpoint.",
+    "documentationURL": "https://opencode.ai/docs",
+    "licenseURL": "https://github.com/dzharikhin/devcontainer-features/blob/master/LICENSE",
+    "keywords": ["ai", "agent", "coding-agent", "opencode"],
+    "options": {
+        "version": {
+            "type": "string",
+            "default": "latest",
+            "description": "Version of OpenCode to install from GitHub releases, e.g. 2.4.2 (a leading v is stripped). 'latest' resolves to the newest v2 release through https://opencode.ai/update/api/latest/cli/npm — GitHub's own 'latest' release still points at the v1 line, so it is never used."
+        }
+    }
+}
